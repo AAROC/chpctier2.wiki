@@ -13,15 +13,15 @@ xrootd02 has 2 enclosures each with 5 trays
 
 Counting from front left :
 
-| 2  | 5  | 8  | 11|
-| 1  | 4  | 7  | 10|
+| 2  | 5  | 8  | 11 |
+| 1  | 4  | 7  | 10 |
 | 0  | 3  | 6  | 9 |
 
 
 Enclosure 0
 tray 0
 
-| 0  | 1  | 2  | HS|
+| 0  | 1  | 2  | HS |
 | 0  | 1  | 2  | 3 |
 | 0  | 1  | 2  | 3 |
 
