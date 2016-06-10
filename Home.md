@@ -6,13 +6,11 @@ Details of the operations and configuration and use of the tier2 facility in Cap
 
 Storage Configuration
 
-table test 
 
-|a|b|c|
-|1|2|3|
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+xrootd02 has 2 enclosures each with 5 trays
+
+|   |   |   |   |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
