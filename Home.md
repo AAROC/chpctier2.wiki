@@ -13,7 +13,6 @@ xrootd02 has 2 enclosures each with 5 trays
 tray 0
 
 | 0  | 1  | 2  |   |
-|---|---|---|---|
 | 0  | 1  | 2  |   |
 | 0  | 1  | 2  |   |
 
