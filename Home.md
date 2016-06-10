@@ -11,11 +11,11 @@ Storage Configuration
 xrootd02 has 2 enclosures each with 5 trays
 
 
-Counting from front left :
+Counting from front left 
 
-| 2  | 5  | 8  | 11 |
-| 1  | 4  | 7  | 10 |
-| 0  | 3  | 6  | 9  |
+| 2  | 5  | 8  | 1 |
+| 1  | 4  | 7  | 1 |
+| 0  | 3  | 6  | 9 |
 
 
 Enclosure 0
