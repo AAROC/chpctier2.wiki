@@ -29,9 +29,10 @@ Counting from front left
 Enclosure 0
 tray 0
 
-| 0  | 1  | 2  | HS |
-| 0  | 1  | 2  | 3  |
-| 0  | 1  | 2  | 3  |
+| 0 | 1 | 2 | HS|
+|---|---|---|---|
+| 0 | 1 | 2 | 3 |
+| 0 | 1 | 2 | 3 |
 
 tray 1
 
